@@ -1,4 +1,4 @@
-const API_KEY = "YOUR_API_KEY";
+const API_KEY = "AIzaSyC507JjPNAqCt4R3m068i_YuivTXVMFLlw";
 
 const searchInput = document.getElementById("searchInput");
 const results = document.getElementById("results");
