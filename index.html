@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>NeonTube Unreal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">⚡ NeonTube Unreal</div>
+  <input id="searchInput" placeholder="Ask Neon AI... (music, mood, focus)" />
+  <button id="searchBtn">Search</button>
+</div>
+
+<div class="layout">
+  <div class="sidebar" id="results"></div>
+
+  <div class="player">
+    <iframe id="videoPlayer" allowfullscreen></iframe>
+    <div id="title"></div>
+  </div>
+
+  <div class="playlist">
+    <h3>Playlist</h3>
+    <div id="playlist"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
